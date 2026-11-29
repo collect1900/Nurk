@@ -4457,5 +4457,12 @@ window.nurkCartoons = [
     "type": "cartoon",
     "description": "NURK for 26-11-28.",
     "image": "assets/cartoons/26-11-28 Black Friday.jpg"
+  },
+  {
+    "title": "Cold Shoulder",
+    "category": "cartoon",
+    "type": "cartoon",
+    "description": "NURK for 26-11-29.",
+    "image": "assets/cartoons/26-11-29 Cold Shoulder.jpg"
   }
 ];

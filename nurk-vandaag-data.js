@@ -75,5 +75,12 @@ window.nurkVandaagCartoons = [
     "type": "cartoon",
     "description": "",
     "image": "assets/cartoons nurkvandaag/26-11-26 uit_de_fvd.jpg"
+  },
+  {
+    "title": "Vechter",
+    "category": "Nurk Vandaag",
+    "type": "cartoon",
+    "description": "",
+    "image": "assets/cartoons nurkvandaag/26-11-29 Vechter.jpg"
   }
 ];
