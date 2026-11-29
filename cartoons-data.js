@@ -4464,5 +4464,12 @@ window.nurkCartoons = [
     "type": "cartoon",
     "description": "NURK for 26-11-29.",
     "image": "assets/cartoons/26-11-29 Cold Shoulder.jpg"
+  },
+  {
+    "title": "Privileged white male",
+    "category": "cartoon",
+    "type": "cartoon",
+    "description": "NURK for 26-11-30.",
+    "image": "assets/cartoons/26-11-30 privileged white male.jpg"
   }
 ];
