@@ -4471,5 +4471,12 @@ window.nurkCartoons = [
     "type": "cartoon",
     "description": "NURK for 26-11-30.",
     "image": "assets/cartoons/26-11-30 privileged white male.jpg"
+  },
+  {
+    "title": "Nurkwins law",
+    "category": "cartoon",
+    "type": "cartoon",
+    "description": "NURK for 26-12-01.",
+    "image": "assets/cartoons/26-12-01 Nurkwins law.jpg"
   }
 ];
