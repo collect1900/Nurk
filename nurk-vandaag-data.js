@@ -89,5 +89,12 @@ window.nurkVandaagCartoons = [
     "type": "cartoon",
     "description": "",
     "image": "assets/cartoons nurkvandaag/26-11-30 buiten de spits.jpg"
+  },
+  {
+    "title": "Uit de partij",
+    "category": "Nurk Vandaag",
+    "type": "cartoon",
+    "description": "",
+    "image": "assets/cartoons nurkvandaag/26-12-01 Uit de partij.jpg"
   }
 ];
