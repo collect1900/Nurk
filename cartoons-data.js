@@ -1792,11 +1792,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-02-02_ice_melania_opening.jpg"
   },
   {
-    "title": "awkward",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-02-03.",
-    "image": "assets/cartoons/26-02-03 awkward.jpg"
+    "image": "assets/cartoons/26-02-03 not on display.jpg"
   },
   {
     "title": "Melania katjes",
@@ -2870,11 +2870,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-06-03 freedom250.jpg"
   },
   {
-    "title": "hope",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-06-04.",
-    "image": "assets/cartoons/26-06-04 hope.jpg"
+    "image": "assets/cartoons/26-06-04 not on display.jpg"
   },
   {
     "title": "dumocrats",
@@ -3605,11 +3605,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-08-06 ABBA.jpg"
   },
   {
-    "title": "everthing was better",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-08-07.",
-    "image": "assets/cartoons/26-08-07 everthing_was_better.jpg"
+    "image": "assets/cartoons/26-08-07 not on display.jpg"
   },
   {
     "title": "democrats hammer",
@@ -3920,11 +3920,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-09-17 gaining character.jpg"
   },
   {
-    "title": "not a robot",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-09-18.",
-    "image": "assets/cartoons/26-09-18 not a robot.jpg"
+    "image": "assets/cartoons/26-09-18 not on display.jpg"
   },
   {
     "title": "best donation",
