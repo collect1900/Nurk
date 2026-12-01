@@ -4478,5 +4478,12 @@ window.nurkCartoons = [
     "type": "cartoon",
     "description": "NURK for 26-12-01.",
     "image": "assets/cartoons/26-12-01 Nurkwins law.jpg"
+  },
+  {
+    "title": "Younger Leadership",
+    "category": "cartoon",
+    "type": "cartoon",
+    "description": "NURK for 26-12-02.",
+    "image": "assets/cartoons/26-12-02 Younger Leadership.jpg?v=20261201-234858"
   }
 ];
