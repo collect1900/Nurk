@@ -3955,11 +3955,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-09-22 ai_reaper.jpg"
   },
   {
-    "title": "conference",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-09-23.",
-    "image": "assets/cartoons/26-09-23 conference.jpg"
+    "image": "assets/cartoons/26-09-23 not on display.jpg"
   },
   {
     "title": "alien war center 1",
