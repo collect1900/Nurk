@@ -1155,11 +1155,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/25-11-06 new_mayor.jpg"
   },
   {
-    "title": "rorschach",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 25-11-07.",
-    "image": "assets/cartoons/25-11-07_rorschach.jpg"
+    "image": "assets/cartoons/25-11-07 not on display.jpg"
   },
   {
     "title": "madhouse 1",
@@ -1288,11 +1288,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/25-11-23 dance.jpg"
   },
   {
-    "title": "dummies",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 25-11-24.",
-    "image": "assets/cartoons/25-11-24 dummies.jpg"
+    "image": "assets/cartoons/25-11-24 not on display.jpg"
   },
   {
     "title": "here is santa",
@@ -1316,11 +1316,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/25-11-27 my_presence.jpg"
   },
   {
-    "title": "egocentric",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 25-11-28.",
-    "image": "assets/cartoons/25-11-28 egocentric.jpg"
+    "image": "assets/cartoons/25-11-28 not on display.jpg"
   },
   {
     "title": "dog whistle",
@@ -1477,11 +1477,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/25-12-19 coaches.jpg"
   },
   {
-    "title": "men folding",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 25-12-20.",
-    "image": "assets/cartoons/25-12-20 men_folding.jpg"
+    "image": "assets/cartoons/25-12-20 not on display.jpg"
   },
   {
     "title": "hond achter slot machine",
@@ -2205,11 +2205,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-03-30 ginger_thimble.jpg"
   },
   {
-    "title": "dino1",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-03-31.",
-    "image": "assets/cartoons/26-03-31 dino1.jpg"
+    "image": "assets/cartoons/26-03-31 not on display.jpg"
   },
   {
     "title": "april fool 1",
@@ -3633,11 +3633,11 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-08-10 drones.jpg"
   },
   {
-    "title": "elephamts remember",
+    "title": "Not on display",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-08-11.",
-    "image": "assets/cartoons/26-08-11 elephamts_remember.jpg"
+    "image": "assets/cartoons/26-08-11 not on display.jpg"
   },
   {
     "title": "catering vehicle",
