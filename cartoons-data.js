@@ -4487,10 +4487,10 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-12-02 Younger Leadership.jpg?v=20261201-234858"
   },
   {
-    "title": "You can see everything",
+    "title": "Better Invite",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-12-03.",
-    "image": "assets/cartoons/26-12-03 You can see everything2.jpg"
+    "image": "assets/cartoons/26-12-03 Better Invite.jpg"
   }
 ];
