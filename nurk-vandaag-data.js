@@ -96,5 +96,12 @@ window.nurkVandaagCartoons = [
     "type": "cartoon",
     "description": "",
     "image": "assets/cartoons nurkvandaag/26-12-01 Uit de partij.jpg"
+  },
+  {
+    "title": "Promes",
+    "category": "Nurk Vandaag",
+    "type": "cartoon",
+    "description": "",
+    "image": "assets/cartoons nurkvandaag/26-12-02 Promes.jpg"
   }
 ];
