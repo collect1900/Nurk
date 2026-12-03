@@ -4494,10 +4494,10 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-12-03 New Years Eve.jpg"
   },
   {
-    "title": "Bombed",
+    "title": "Care less",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-12-04.",
-    "image": "assets/cartoons/26-12-04 Bombed.jpg"
+    "image": "assets/cartoons/26-12-04 care less.jpg"
   }
 ];
