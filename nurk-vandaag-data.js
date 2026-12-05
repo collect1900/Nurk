@@ -109,6 +109,6 @@ window.nurkVandaagCartoons = [
     "category": "Nurk Vandaag",
     "type": "cartoon",
     "description": "",
-    "image": "assets/cartoons nurkvandaag/26-12-05 Mona.jpg"
+    "image": "assets/cartoons nurkvandaag/26-12-05 Mona.jpg?v=20261205-140609"
   }
 ];
