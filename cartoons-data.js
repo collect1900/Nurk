@@ -4499,5 +4499,12 @@ window.nurkCartoons = [
     "type": "cartoon",
     "description": "NURK for 26-12-04.",
     "image": "assets/cartoons/26-12-04 care less.jpg"
+  },
+  {
+    "title": "Our lunatic",
+    "category": "cartoon",
+    "type": "cartoon",
+    "description": "NURK for 26-12-05.",
+    "image": "assets/cartoons/26-12-05 our lunatic.jpg"
   }
 ];
