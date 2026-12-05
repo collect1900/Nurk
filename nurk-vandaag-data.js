@@ -103,5 +103,12 @@ window.nurkVandaagCartoons = [
     "type": "cartoon",
     "description": "",
     "image": "assets/cartoons nurkvandaag/26-12-02 Promes.jpg?v=20261202-111422"
+  },
+  {
+    "title": "Mona",
+    "category": "Nurk Vandaag",
+    "type": "cartoon",
+    "description": "",
+    "image": "assets/cartoons nurkvandaag/26-12-05 Mona.jpg"
   }
 ];
