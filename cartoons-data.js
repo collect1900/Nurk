@@ -4520,5 +4520,12 @@ window.nurkCartoons = [
     "type": "cartoon",
     "description": "NURK for 26-12-07.",
     "image": "assets/cartoons/26-12-07 Santa at the dry cleaners.jpg"
+  },
+  {
+    "title": "Googled so much about you",
+    "category": "cartoon",
+    "type": "cartoon",
+    "description": "NURK for 26-12-08.",
+    "image": "assets/cartoons/26-12-08 googled so much about you.jpg"
   }
 ];
