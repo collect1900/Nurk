@@ -111,4 +111,4 @@ window.nurkVandaagCartoons = [
     "description": "",
     "image": "assets/cartoons nurkvandaag/26-12-05 Mona.jpg?v=20261205-140609"
   }
-];
+, {"title":"Ramptoeristen","category":"Nurk Vandaag","type":"cartoon","description":"","image":"assets/cartoons nurkvandaag/26-12-07 Ramptoeristen.jpg"} ];
