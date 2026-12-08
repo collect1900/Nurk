@@ -4522,10 +4522,10 @@ window.nurkCartoons = [
     "image": "assets/cartoons/26-12-07 Santa at the dry cleaners.jpg"
   },
   {
-    "title": "Googled so much about you",
+    "title": "Warren Buffett adage",
     "category": "cartoon",
     "type": "cartoon",
     "description": "NURK for 26-12-08.",
-    "image": "assets/cartoons/26-12-08 googled so much about you.jpg"
+    "image": "assets/cartoons/26-12-08 Warren Buffett adage.jpg"
   }
-, {"title":"Warren Buffett adage","category":"cartoon","type":"cartoon","description":"NURK for 26-12-08.","image":"assets/cartoons/26-12-08 Warren Buffett adage.jpg"} ];
+];
