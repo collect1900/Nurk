@@ -4528,4 +4528,4 @@ window.nurkCartoons = [
     "description": "NURK for 26-12-08.",
     "image": "assets/cartoons/26-12-08 Warren Buffett adage.jpg"
   }
-];
+, {"title":"Wish list","category":"cartoon","type":"cartoon","description":"NURK for 26-12-09.","image":"assets/cartoons/26-12-09 wish list.jpg"} ];
