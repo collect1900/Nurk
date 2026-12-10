@@ -4528,4 +4528,4 @@ window.nurkCartoons = [
     "description": "NURK for 26-12-08.",
     "image": "assets/cartoons/26-12-08 Warren Buffett adage.jpg"
   }
-, {"title":"Spending bill","category":"cartoon","type":"cartoon","description":"NURK for 26-12-09.","image":"assets/cartoons/26-12-09 spending bill.jpg"} , {"title":"Morons","category":"cartoon","type":"cartoon","description":"NURK for 26-12-10.","image":"assets/cartoons/26-12-10 Morons.jpg"} ];
+, {"title":"Spending bill","category":"cartoon","type":"cartoon","description":"NURK for 26-12-09.","image":"assets/cartoons/26-12-09 spending bill.jpg"} , {"title":"Morons","category":"cartoon","type":"cartoon","description":"NURK for 26-12-10.","image":"assets/cartoons/26-12-10 Morons.jpg"} , {"title":"Wish list","category":"cartoon","type":"cartoon","description":"NURK for 26-12-11.","image":"assets/cartoons/26-12-11 wish list.jpg"} ];
